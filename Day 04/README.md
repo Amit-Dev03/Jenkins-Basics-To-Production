@@ -1,15 +1,5 @@
 # Day 4: Jenkins Freestyle Power-Ups | Build Parameters, Branch Input, Poll SCM & Cron Cleanup
 
-## Video reference for Day 4 is the following:
-
-[![Watch the video](https://img.youtube.com/vi/56iDHrLgqxw/maxresdefault.jpg)](https://www.youtube.com/watch?v=56iDHrLgqxw)
-
----
-## ⭐ Support the Project  
-If this **repository** helps you, give it a ⭐ to show your support and help others discover it! 
-
----
-
 * [Introduction](#introduction)  
 * [Inside `$JENKINS_HOME`: What Lives in the Jenkins Home Directory](#inside-jenkins_home-what-lives-in-the-jenkins-home-directory)  
   * [Top-Level Configuration (Files)](#top-level-configuration-files)  

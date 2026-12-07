@@ -1,16 +1,5 @@
 # Day 3: What is Jenkins? Jenkins Installation Options, Docker Setup & Freestyle Job
 
-## Video reference for Day 3 is the following:
-
-[![Watch the video](https://img.youtube.com/vi/woZ1fsholS4/maxresdefault.jpg)](https://www.youtube.com/watch?v=woZ1fsholS4&ab_channel=CloudWithVarJosh)
-
-
----
-## ⭐ Support the Project  
-If this **repository** helps you, give it a ⭐ to show your support and help others discover it! 
-
----
-
 ## Table of Contents
 
 * [Introduction](#introduction)  
